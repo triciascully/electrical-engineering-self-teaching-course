@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECE + EE Academy — NYU Electrical & Computer Engineering (BS + MS)</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- KaTeX (vendored locally, fully offline) -->
+  <link rel="stylesheet" href="vendor/katex/katex.min.css" />
+  <script defer src="vendor/katex/katex.min.js"></script>
+  <script defer src="vendor/katex/auto-render.min.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <nav id="nav"></nav>
+    <div>
+      <div class="topbar">
+        <button id="menuBtn" aria-label="Menu">☰</button>
+        <strong>⚡ ECE + EE Academy</strong>
+      </div>
+      <main id="content"><div id="main"></div></main>
+    </div>
+  </div>
+
+  <!-- Content: index sets up COURSE, each module pushes itself, reviews last -->
+  <script src="js/content/index.js"></script>
+  <script src="js/content/m01-calculus.js"></script>
+  <script src="js/content/m02-linear-algebra-de.js"></script>
+  <script src="js/content/m03-discrete-math.js"></script>
+  <script src="js/content/m04-probability.js"></script>
+  <script src="js/content/m05-programming.js"></script>
+  <script src="js/content/m06-physics.js"></script>
+  <script src="js/content/m07-circuits.js"></script>
+  <script src="js/content/m08-digital-logic.js"></script>
+  <script src="js/content/m09-electronics.js"></script>
+  <script src="js/content/m10-signals-systems.js"></script>
+  <script src="js/content/m11-architecture.js"></script>
+  <script src="js/content/m12-electromagnetics.js"></script>
+  <script src="js/content/m13-embedded.js"></script>
+  <script src="js/content/m14-control.js"></script>
+  <script src="js/content/m15-communications.js"></script>
+  <script src="js/content/m16-power.js"></script>
+  <script src="js/content/m17-dsp.js"></script>
+  <script src="js/content/m18-linear-systems.js"></script>
+  <script src="js/content/m19-vlsi-rf.js"></script>
+  <script src="js/content/m20-capstone.js"></script>
+  <script src="js/content/reviews.js"></script>
+
+  <!-- Engine (deferred so vendored KaTeX is ready before the first render) -->
+  <script defer src="js/app.js"></script>
+</body>
+</html>
